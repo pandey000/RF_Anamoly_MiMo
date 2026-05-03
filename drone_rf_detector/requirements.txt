@@ -1,0 +1,18 @@
+# ============================================================
+# DRONE RF DETECTOR — Python Requirements
+# ============================================================
+# Install with:  pip install -r requirements.txt
+#
+# NOTE: The bladerf Python package (listed last) requires the
+# BladeRF Windows driver to already be installed at OS level.
+# Run setup.ps1 first — it handles the driver installation.
+# ============================================================
+
+numpy>=1.24.0
+pyzmq>=25.0.0
+
+# BladeRF Python bindings
+# Requires BladeRF CLI + driver installed via setup.ps1
+# If pip install fails, install manually from:
+# https://www.nuand.com/bladerf-software-downloads/
+bladerf>=2022.09
